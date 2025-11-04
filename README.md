@@ -1,7 +1,7 @@
 
 # Trading Platform – Web API Development (Work Example)
 
-A high-level overview of the Trading Platform API I developed at Zetradex. Due to confidentiality, the actual code cannot be shared, but here's an outline of the project and my contributions.
+A high-level overview of the Trading Platform API I developed at .... Due to confidentiality, the actual code cannot be shared, but here's an outline of the project and my contributions.
 
 ---
 
