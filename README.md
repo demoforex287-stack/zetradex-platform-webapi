@@ -52,5 +52,4 @@ A high-level overview of the Trading Platform API I developed at Zetradex. Due t
 
 ### Contact
 For more information about this project or my experience, feel free to reach out:
-- Email: youremail@example.com
-- LinkedIn: [Your LinkedIn Profile](https://www.linkedin.com/in/yourprofile/)
+- Email: devangelova@gmail.com
